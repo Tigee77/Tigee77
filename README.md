@@ -12,9 +12,9 @@ It has blackjack, poker, and horse betting. It is just a fun little website. It 
 It can do Delta Math and Boom cards for you! It works by using OCR to scam for text then uses a math solver to solve. IT needs a free google AI studio key. it uses gemini 3.5 lite
 [HOMEWORK](https://github.com/VihaanKapoor77/Homework_AI_Agent)
 
-## 3. my coding AI agent
-the more boring AI agent that can code for you. It uses tools like github search to code. It also uses gemini 3.5 lite
-[AI](https://github.com/VihaanKapoor77/AI_Agent)
+## 3. Stulang
+My open source coding lang. Used for making webistes. It transpiles to HTML code meaning you can code websites with it! 
+[Stulang](https://github.com/Stupidest-Ideas/StuLang)
 
 
 ## 3. My N-gon cheats
