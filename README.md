@@ -3,7 +3,7 @@ Me Readme :)
 
 # Key Projects
 
-These are some of my most proudest and most skilled projects. There is only 4 of them of take a deep dive about it and look into it because each one has a special story. :)
+These are some of my most proudest and most skilled projects. There is only 4 of them of take a deep dive about it and look into it because each one has a special story. :) Also not ranked btw. 
 
 ## 1. My website
 It has blackjack, poker, and horse betting. It is just a fun little website. It even had online online poker but railway free trial ended :( . This really shows about Web design and game design. I made this because I wanted to(wow really) and I wanted a website to play blackjack with good settings. I could never, ever get a skilled one. Now it has 4 things -
