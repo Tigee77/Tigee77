@@ -1,6 +1,26 @@
 # VihaanKapoor77
 Me Readme :)
 
+# Tech Skills
+This is just what I am good at. Here will some languages and libraries I like to use.
+
+## Languages
+1. Python
+2. Stulang(yes I am better at python then my own damm lang...)
+3. JS
+4. C++
+
+## Library's and Frameworks
+1. Gemini's Free AI API key(THANK YOUUUUU)
+2. Browser use
+3. Lang graph
+
+## Skills
+1. AI agent automation
+2. Programing Language devlopment
+3. Website development  
+
+
 # Key Projects
 
 These are some of my most proudest and most skilled projects. There is only 4 of them of take a deep dive about it and look into it because each one has a special story. :) Also not ranked btw. 
