@@ -17,7 +17,7 @@ It can do Delta Math and Spanish Boom cards for you! Look I know this is not the
 [HOMEWORK](https://github.com/VihaanKapoor77/Homework_AI_Agent)
 
 ## 3. Stulang
-My open source coding lang. This one is special, this one is easily the most real world application yet. So I was learning swiftui for a apple dev challenge. I saw how easy and simple it was and asked 1 thing. "Why can't web dev be that easy" so I made stulang. It makes making websites very EASY. You just put a View and a Object then Boom something real is happening. This one could go big(I hope) and I am trying to push it and make it better everyday. It is most likey the one you are looking for(boring) but still try it out its cool! 
+My open source coding lang. This one is special, this one is easily the most real world application yet. So I was learning swiftui for a apple dev challenge. I saw how easy and simple it was and asked 1 thing. "Why can't web dev be that easy" so I made stulang. It makes making websites very EASY. You just put a View and a Object then Boom something real is happening. This one could go big(I hope) and I am trying to push it and make it better everyday. It is most likey the one you are looking for(ok I was going to make a boring joke. but I like this one it was fun.) but still try it out its cool! 
 [Stulang](https://github.com/Stupidest-Ideas/StuLang)
 
 
