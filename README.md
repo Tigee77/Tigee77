@@ -61,7 +61,20 @@ In a game called N-gon by landgreen, it's a great game. You travel through a wor
 
 **Description. From the Google themselves** -
 
-[Insert original Google certification description here]
+This six-course certificate, developed by Google, is designed to
+provide IT professionals with in-demand skills -- including Python,
+Git, and IT automation -- that can help them advance their careers.
+The hands-on curriculum is designed to teach learners how to write
+code in Python, with a special focus on how this applies to
+automating tasks in the world of IT support and systems
+administration. Those who received this certificate passed all graded
+assessments with a score of 80% of above. They should have a
+strong foundation in how to use Git and GitHub, troubleshoot and
+debug complex problems, and apply automation at scale by using
+configuration management and the Cloud in order to prepare them
+for more advanced IT Support Specialist or Junior Systems
+Administrator positions
+
 
 **Skills gained** -
 1. Learned all core Python syntax
@@ -77,7 +90,14 @@ In a game called N-gon by landgreen, it's a great game. You travel through a wor
 
 **Description. From Packt themselves** -
 
-[Insert original Packt certification description here]
+Congratulations on successfully completing the Build Your Own
+Programming Language specialization. You designed and
+implemented a programming language, performed semantic
+analysis, generated intermediate code, and integrated language
+features with development tools. You demonstrated proficiency in
+compiler construction, language implementation, and runtime
+systems, completing a comprehensive journey in language design
+and development.
 
 **Skills gained** -
 1. Learned how to design a programming language
