@@ -33,14 +33,14 @@ It has blackjack, poker, and horse betting. It is just a fun little website. It 
 1. Blackjack: It is a simple game. It keeps track of your wins and losses. Even a auto card counter and hint helper!.
 2. Poker: Most likely my favorite one. I made 2 version online(which used to work but Railway trial ended) and offline. I made online because my and my friends used to play with each other little tournaments. The website we used never let us set our money, this one did. Offline was because poker bot were trash and never worked so I made my own(lowkey hard)
 3. Horse-Bet: This one was just for pure fun. With weird names and same "interesting" mechanics. It is made for fun. I did have to make betting odds and random races so don't leave this one out
-4. Blackjack trainer: This one sucks. I am just being honest but it was made so I could do blackjack. I cared about this one the least but it's still worth it to check out because everyone needs to learn.
+4. Blackjack trainer: This one isn't the best. I am just being honest but it was made so I could do blackjack. I cared about this one the least but it is still a part of the website and is the only one with value other then pure fun, so try it.
 
-[TIGEEEEEEEEE](https://tigeedev.org "TIGEE IS W")
+[TIGEE](https://tigeedev.org "TIGEE IS W")
 
 ## 2. My Homework AI Agent
 It can do DeltaMath and Spanish Boom cards for you! Look I know this is not the greatest look ok? But set aside the ethics and look at how it works it's pretty cool It works by using OCR to scan for text then uses a math solver to solve. The AI can use a tool called Browser Use and can click the answer for you! It needs a free Google AI Studio key and it uses Gemini 3.5 Lite. This one is the HARDEST and most impressive(maybe StuLang but this is goated) IF you need to try out one project it HAS to be this one. The code behind it is pretty cool so pay extra attention (DISCLAIMER: never used it on real homework)
 
-[HOMEWORK](https://github.com/VihaanKapoor77/Homework_AI_Agent)
+[Try It!](https://github.com/VihaanKapoor77/Homework_AI_Agent)
 
 ## 3. StuLang
 My open source coding lang. This one is special, this one is easily the most real world application yet. So I was learning SwiftUI for a Apple dev challenge. I saw how easy and simple it was and asked 1 thing. "Why can't web dev be that easy" so I made StuLang. It makes making websites very EASY. You just put a View and a Object then Boom something real is happening. This one could go big and I am trying to push it and make it better every day. It is most likely the one you are looking for(ok I was going to make a boring joke. but I like this one it was fun) but still try it out it's cool! Now to make it clear this is a full programming language. I made a VS Code extension. Very deep syntax(may have used AI a bit too much lol but I designed it still) and even Terminal commands so don't take this lightly.
