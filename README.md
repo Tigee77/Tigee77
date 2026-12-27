@@ -10,13 +10,13 @@ This is just what I am good at. Here are some languages and libraries I like to 
 3. JS
 4. C++
 
-## Library's and Frameworks
-1. Gemini's Free AI API key(THANK YOUUUUU)
-2. Browser use
-3. Lang graph
+## Library's, Frameworks and APIS
+1. Gemini's AI API key(THANK YOUUUUU)
+2. Browser Use
+3. Lang Graph
 
 ## Skills
-1. AI agent automation
+1. AI agent Development and Automation
 2. Programing Language devlopment
 3. Website development  
 
@@ -29,7 +29,7 @@ These are some of my most proudest and most skilled projects. There is only 4 of
 It has blackjack, poker, and horse betting. It is just a fun little website. It even had online online poker but railway free trial ended :( . This really shows about Web design and game design. I made this because I wanted to(wow really) and I wanted a website to play blackjack with good settings. I could never, ever get a skilled one. Now it has 4 things -
 1. Blackjack: It is a simple game. It keeps track of your wins and loses. even a auto card counter and hint helper!.
 2. Poker: Most likey my favorite one. I made 2 version online(which used to work but railway trail ended :( ) and offline. I made online because my and my friends used to play with each other little tourments. The website we used never let us set our money, this one did. offline was because poker bot were trash and never worked so I made my own(lowkey hard)
-3. Horse-Bet: This one was just for pure fun. With weird names and the black horse being faster then white(My lawyer advised me to tell you this just a coincidence  and not a racist remark. I do not discriminate based on sex, gender, race, religion,nationality and sexual orientation) it is made for fun. I did have to make betting odds and random races so don't leave this one out
+3. Horse-Bet: This one was just for pure fun. With weird names and the black horse being faster then white(My lawyer advised me to tell you this just a coincidence  and not a racist remark. I do not discriminate based on sex, gender, race, religion, nationality and sexual orientation) it is made for fun. I did have to make betting odds and random races so don't leave this one out
 4. Blackjack trainer: lowkey this one sucks the most but it was made so I could do blackjack. I cared about this one the least but Its still worth it to check out because everyone needs to learn.
 [TIGEEEEEEEEE](https://tigeedev.org "TIGEE IS W")
 ## 2. My Homework AI Agent
