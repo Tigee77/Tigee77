@@ -13,7 +13,7 @@ It has blackjack, poker, and horse betting. It is just a fun little website. It 
 4. Blackjack trainer: lowkey this one sucks the most but it was made so I could do blackjack. I cared about this one the least but Its still worth it to check out because everyone needs to learn.
 [TIGEEEEEEEEE](https://tigeedev.org "TIGEE IS W")
 ## 2. My Homework AI Agent
-It can do Delta Math and Spanish Boom cards for you! Look I know this is not the greatest look ok? But set aside the ethics and look at how it works its pretty cool It works by using OCR to scam for text then uses a math solver to solve. The AI can use a tool called browser use and can click the answer for you! It needs a free google AI studio key and it uses gemini 3.5 lite. This one is the HARDEST and most impressive(maybe stulang but this is goated) IF you need to try out on project it HAS to be this one. The code behied it is pretty cool so don't judge this one because of the idea(never used it on real homework btw)
+It can do Delta Math and Spanish Boom cards for you! Look I know this is not the greatest look ok? But set aside the ethics(I get it not the greatest look but come onnn its great!) and look at how it works its pretty cool It works by using OCR to scam for text then uses a math solver to solve. The AI can use a tool called browser use and can click the answer for you! It needs a free google AI studio key and it uses gemini 3.5 lite. This one is the HARDEST and most impressive(maybe stulang but this is goated) IF you need to try out on project it HAS to be this one. The code behind it is pretty cool so don't judge this one because of the idea(never used it on real homework btw)
 [HOMEWORK](https://github.com/VihaanKapoor77/Homework_AI_Agent)
 
 ## 3. Stulang
