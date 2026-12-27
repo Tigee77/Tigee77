@@ -2,7 +2,7 @@
 Me Readme :)
 
 # AI disclaimer
-I used AI to assist me in the code. I used it for code generation and debuging. But I still claim ownership and primary developer of my projects. I believe AI is a useful tool which can be used to advanced my project 
+I used AI to assist me in the code. I used it for code generation and debugging. But I still claim being primary developer of my projects. I believe AI is a useful tool which can be used to advanced my project. I only used AI to help see whats missing in the README not to write it(I really didn't listen TBH)
 
 # Tech Skills
 This is just what I am good at. Here are some languages and libraries I like to use.
