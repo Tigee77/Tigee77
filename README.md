@@ -2,7 +2,7 @@
 Me Readme :)
 
 # AI disclaimer
-I used AI to assist me in the code. I used it for code generation and debugging. But I still claim being primary developer of my projects. I believe AI is a useful tool which can be used to advanced my project. I only used AI to help see whats missing in the README not to write it(I really didn't listen TBH)
+I used AI to assist me in the code. I used it for code generation and debugging. But I still claim being primary developer of my projects. I believe AI is a useful tool which can be used to advanced my project. 
 
 # Tech Skills
 This is just what I am good at. Here are some languages and libraries I like to use.
@@ -40,7 +40,8 @@ It can do Delta Math and Spanish Boom cards for you! Look I know this is not the
 [HOMEWORK](https://github.com/VihaanKapoor77/Homework_AI_Agent)
 
 ## 3. Stulang
-My open source coding lang. This one is special, this one is easily the most real world application yet. So I was learning swiftui for a apple dev challenge. I saw how easy and simple it was and asked 1 thing. "Why can't web dev be that easy" so I made stulang. It makes making websites very EASY. You just put a View and a Object then Boom something real is happening. This one could go big(I hope) and I am trying to push it and make it better everyday. It is most likey the one you are looking for(ok I was going to make a boring joke. but I like this one it was fun.) but still try it out its cool! 
+My open source coding lang. This one is special, this one is easily the most real world application yet. So I was learning swiftui for a apple dev challenge. I saw how easy and simple it was and asked 1 thing. "Why can't web dev be that easy" so I made stulang. It makes making websites very EASY. You just put a View and a Object then Boom something real is happening. This one could go big(I hope) and I am trying to push it and make it better everyday. It is most likely the one you are looking for(ok I was going to make a boring joke. but I like this one it was fun.) but still try it out its cool! Now to make it clear this is a full programming language. I made a VS code extentnion. Very deep syntax(may have used AI a bit too much lol but I designed it still) and even Terminal commands so don't take this lightly.
+
 [Stulang](https://github.com/Stupidest-Ideas/StuLang)
 
 
