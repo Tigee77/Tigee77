@@ -1,25 +1,31 @@
 # VihaanKapoor77
 Me Readme :)
 
-# Intro
+# Key Projects
 
-Here will be some highlight projects you can see.
+These are some of my most proudest and most skilled projects. There is 4 of them of take a deep dive about it and look into it because each one has a special story. :)
 
 ## 1. My website
-It has blackjack, poker, and horse betting. It is just a fun little website. It even had online online poker but railway free trial ended :( 
+It has blackjack, poker, and horse betting. It is just a fun little website. It even had online online poker but railway free trial ended :( . This really shows about Web design and game design. I made this because I wanted to(wow really) and I wanted a website to play blackjack with good settings. I could never, ever get a skilled one. Now it has 4 things -
+1. Blackjack: It is a simple game. It keeps track of your wins and loses. even a auto card counter and hint helper!.
+2. Poker: Most likey my favorite one. I made 2 version online(which used t0 work but railway trail ended :( ) and offline. I made online because my and my friends used to play with each other little tourments. The website we used never let us set our money, this one did. offline was because poker bot were trash and never worked so I made my own(lowkey hard)
+3. Horse-Bet: This one was just for pure fun. With weird names and the black horse being faster then white(AYO WHAT) it is made for fun. I did have ot make betting odds and random races so don't leave this one out
+4. Blackjack trainer: lowkey this one sucks the most but it was made so I could do blackjack. I cared about this one the least but Its still worth it to check out because everyone needs to learn.
 [TIGEEEEEEEEE](https://tigeedev.org "TIGEE IS W")
 ## 2. My Homework AI Agent
-It can do Delta Math and Boom cards for you! It works by using OCR to scam for text then uses a math solver to solve. IT needs a free google AI studio key. it uses gemini 3.5 lite
+It can do Delta Math and Spanish Boom cards for you! Look I know this is not the greatest look ok? But set aside the ethics and look at how it works its pretty cool It works by using OCR to scam for text then uses a math solver to solve. The AI can use a tool called browser use and can click the answer for you! It needs a free google AI studio key and it uses gemini 3.5 lite. This one is the HARDEST and most impressive(maybe stulang but this is goated) IF you need to try out on project it HAS to be this one. The code behied it is pretty cool so don't judge this one because of the idea(never used it on real homework btw)
 [HOMEWORK](https://github.com/VihaanKapoor77/Homework_AI_Agent)
 
 ## 3. Stulang
-My open source coding lang. Used for making webistes. It transpiles to HTML code meaning you can code websites with it! 
+My open source coding lang. This one is special, this one is easily the most real world application yet. So I was learning swiftui for a apple dev challenge. I saw how easy and simple it was and asked 1 thing. "Why can't web dev be that easy" so I made stulang. It makes making websites very EASY. You just put a View and a Object then Boom something real is happening. This one could go big(I hope) and I am trying to push it and make it better everyday. It is most likey the one you are looking for(boring) but still try it out its cool! 
 [Stulang](https://github.com/Stupidest-Ideas/StuLang)
 
 
-## 3. My N-gon cheats
-In a game called N-gon by landgreen. It cheats for you by making you invisible and giving all weapons. Plus killing all enemies in the level 
-[N-GON](https://github.com/VihaanKapoor77/N-gon-Cheats)
+## 4. My N-gon cheats
+In a game called N-gon by landgreen(W game btw). You travel thought a world of polygons while trying to kill them with powerups and weapons. My friends were trying to make the most OP combos in the game so me being me I blew them out the water. It cheats for you by making you invincible and giving all weapons. AND GUESS WHAT IT JUST KILLS EVERY SINGLE EMANY IN THE LEVEL AND YOU CAN JUST SKIP IT WITH A BUTTON. You may be asking "This isn't as hard as others. has no use why did you make it 1 of you 4?" 1. seeing their faces after i showed them this and 2. N-gon is a pretty big game so this shows how i can integrate code into big datasets. I mean you may not want absolute dominion but making a mod in the game definitely shows something.(mental problems is what it shows) but still it is cool and useful. Try it out its fun!
+
+[N-GON](https://github.com/landgreen/n-gon)
+[Cheats](https://github.com/VihaanKapoor77/N-gon-Cheats)
 
 # My Certifications & Professional Development
 
