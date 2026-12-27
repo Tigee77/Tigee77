@@ -2,7 +2,7 @@
 Me Readme :)
 
 # Tech Skills
-This is just what I am good at. Here will some languages and libraries I like to use.
+This is just what I am good at. Here are some languages and libraries I like to use.
 
 ## Languages
 1. Python
@@ -23,7 +23,7 @@ This is just what I am good at. Here will some languages and libraries I like to
 
 # Key Projects
 
-These are some of my most proudest and most skilled projects. There is only 4 of them of take a deep dive about it and look into it because each one has a special story. :) Also not ranked btw. 
+These are some of my most proudest and most skilled projects. There is only 4 of them of take a deep dive about it and look into it because each one has a special story. :) Also not ranked btw and that's on propose. Now look I say which one I think is my best and my favorite but the ranking? I want that to be you so look at all of them see whats good, see whats bad then tell me what is the ranking.
 
 ## 1. My website
 It has blackjack, poker, and horse betting. It is just a fun little website. It even had online online poker but railway free trial ended :( . This really shows about Web design and game design. I made this because I wanted to(wow really) and I wanted a website to play blackjack with good settings. I could never, ever get a skilled one. Now it has 4 things -
