@@ -13,7 +13,7 @@ This is just what I am good at. Here are some languages and libraries I like to 
 3. JS
 4. C++
 
-## Library's, Frameworks and APIS
+## Library's, Frameworks and APIs
 1. Gemini's AI API key(THANK YOUUUUU)
 2. Browser Use
 3. Lang Graph
